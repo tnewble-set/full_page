@@ -1,0 +1,24 @@
+.head { background-color: #1f2937;
+    padding: 200px;
+    display: flex;
+} 
+.title {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+.logo { font-family: Arial;
+}
+.headers {
+font-family: 'Lucida Sans', 'Lucida Sans Regular';
+font-size: 16px;
+color:aqua;
+flex: 1;
+margin-inline-end: auto;
+flex-direction: row;}
+
+.container { background: #1f2937;
+    display: flexbox;
+
+}
